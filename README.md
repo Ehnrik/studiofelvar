@@ -15,10 +15,11 @@ Static one-page site. No build step — Cloudflare serves these files as-is.
 - `assets/` — artwork and the awards photo
 - `robots.txt`, `sitemap.xml`
 
+## Changes (Nov 2026)
+- Removed template-style details: monospace labels, 01–06 numbering, scroll animations.
+- Bigger headline, project titles and descriptions; wider videos.
+- Credit columns top-aligned; podcast artwork no longer cropped at medium widths.
+- Instagram link in the footer; structured data for search engines.
+
 ## Still to do
-- Videos for Sportzentrum Oerlikon and Do You Accept Cookies? — both entries show striped
-  16:9 placeholders sized for the real footage. Export ~720p H.264 under 25 MB (Cloudflare's
-  per-file limit), drop into `assets/`, and the placeholder swaps for a `<video>` element.
-- Articulat CF: upload woff2 files to `assets/fonts/`, replace the Google Fonts `<link>`
-  with an `@font-face` block, change `font-family: Archivo` to `Articulat CF`.
-- No Open Graph image yet — a 1200x630 `assets/og.jpg` would give shared links a preview.
+- Add Manuela Menzi Studio once the video file arrives.
